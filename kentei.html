@@ -1,0 +1,2210 @@
+<!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset="UTF-8">
+            <title>&#x30d3;&#x30b8;&#x30cd;&#x30b9;&#x6587;&#x66f8;&#x691c;&#x5b9a;</title>
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <style>
+/* From extension vscode.github */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+.vscode-dark img[src$=\#gh-light-mode-only],
+.vscode-light img[src$=\#gh-dark-mode-only],
+.vscode-high-contrast:not(.vscode-high-contrast-light) img[src$=\#gh-light-mode-only],
+.vscode-high-contrast-light img[src$=\#gh-dark-mode-only] {
+	display: none;
+}
+
+</style>
+            
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/markdown.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/highlight.css">
+<style>
+            body {
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe WPC', 'Segoe UI', system-ui, 'Ubuntu', 'Droid Sans', sans-serif;
+                font-size: 14px;
+                line-height: 1.6;
+            }
+        </style>
+        <style>
+.task-list-item {
+    list-style-type: none;
+}
+
+.task-list-item-checkbox {
+    margin-left: -20px;
+    vertical-align: middle;
+    pointer-events: none;
+}
+</style>
+<style>
+:root {
+  --color-note: #0969da;
+  --color-tip: #1a7f37;
+  --color-warning: #9a6700;
+  --color-severe: #bc4c00;
+  --color-caution: #d1242f;
+  --color-important: #8250df;
+}
+
+</style>
+<style>
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-note: #2f81f7;
+    --color-tip: #3fb950;
+    --color-warning: #d29922;
+    --color-severe: #db6d28;
+    --color-caution: #f85149;
+    --color-important: #a371f7;
+  }
+}
+
+</style>
+<style>
+.markdown-alert {
+  padding: 0.5rem 1rem;
+  margin-bottom: 16px;
+  color: inherit;
+  border-left: .25em solid #888;
+}
+
+.markdown-alert>:first-child {
+  margin-top: 0
+}
+
+.markdown-alert>:last-child {
+  margin-bottom: 0
+}
+
+.markdown-alert .markdown-alert-title {
+  display: flex;
+  font-weight: 500;
+  align-items: center;
+  line-height: 1
+}
+
+.markdown-alert .markdown-alert-title .octicon {
+  margin-right: 0.5rem;
+  display: inline-block;
+  overflow: visible !important;
+  vertical-align: text-bottom;
+  fill: currentColor;
+}
+
+.markdown-alert.markdown-alert-note {
+  border-left-color: var(--color-note);
+}
+
+.markdown-alert.markdown-alert-note .markdown-alert-title {
+  color: var(--color-note);
+}
+
+.markdown-alert.markdown-alert-important {
+  border-left-color: var(--color-important);
+}
+
+.markdown-alert.markdown-alert-important .markdown-alert-title {
+  color: var(--color-important);
+}
+
+.markdown-alert.markdown-alert-warning {
+  border-left-color: var(--color-warning);
+}
+
+.markdown-alert.markdown-alert-warning .markdown-alert-title {
+  color: var(--color-warning);
+}
+
+.markdown-alert.markdown-alert-tip {
+  border-left-color: var(--color-tip);
+}
+
+.markdown-alert.markdown-alert-tip .markdown-alert-title {
+  color: var(--color-tip);
+}
+
+.markdown-alert.markdown-alert-caution {
+  border-left-color: var(--color-caution);
+}
+
+.markdown-alert.markdown-alert-caution .markdown-alert-title {
+  color: var(--color-caution);
+}
+
+</style>
+        <link rel="stylesheet" href="kentei.css">
+        </head>
+        <body class="vscode-body vscode-light">
+            <nav id="sitemap" aria-label="サイトマップ">
+              <h4>サイトマップ</h4>
+              <button id="themeToggle" aria-label="テーマ切替" style="float:right;margin-top:-28px;background:transparent;border:1px solid rgba(0,0,0,0.08);padding:6px 8px;border-radius:8px;cursor:pointer">🌙</button>
+              <ul>
+                <li><a href="index.html">アプリ一覧</a></li>
+                <li><a href="kentei.html">ビジネス文書検定教科書</a></li>
+              </ul>
+            </nav>
+            <script>
+              (function(){
+                function applyTheme(t){
+                  document.documentElement.setAttribute('data-theme',t);
+                  localStorage.setItem('site-theme',t);
+                  var btn=document.getElementById('themeToggle');
+                  if(btn) btn.textContent = t==='dark' ? '☀️' : '🌙';
+                }
+
+                var saved = localStorage.getItem('site-theme');
+                var initial = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+                applyTheme(initial);
+
+                var toggle = document.getElementById('themeToggle');
+                if(toggle){
+                  toggle.addEventListener('click',function(){
+                    var now = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+                    applyTheme(now);
+                  });
+                }
+
+                try{
+                  var links = document.querySelectorAll('#sitemap a');
+                  links.forEach(function(a){
+                    if(a.getAttribute('href')===location.pathname.replace(/^.*\//,'')){
+                      a.style.fontWeight='700';
+                      a.style.background='var(--accent-soft)';
+                    }
+                  });
+                }catch(e){}
+              })();
+            </script>
+            <!--<meta name="viewport" content="width=device-width, initial-scale=1.0">
+-->
+<h1 id="ビジネス文書検定">ビジネス文書検定</h1>
+<h2 id="求められる文書作成スキル">求められる文書作成スキル</h2>
+<h3 id="文書作成ポイント">文書作成ポイント</h3>
+<ol>
+<li>表題（件名）は丁寧さを意識する</li>
+<li>適切な「頭語」を使う</li>
+<li>「さて」の前は一文字空ける</li>
+<li>「つきましては」の前は一文字空ける</li>
+<li>「まずは」の前は一文字空ける</li>
+<li>「さて」「つきましては」「まずは」の順番を守る</li>
+<li>「拝啓　毎々、格別のお引き立てにあずかり,誠にありがとうございます。厚くお礼申し上げます。」は前文</li>
+<li>「さて,ご依頼の「今年度版製品カタログ」,本日別送いたしました。つきましては,内容をご検討の上,なにとぞご用命を賜りますよう,お願い申し上げます。」は主文</li>
+<li>「まずは,ご案内かたがたお願い申し上げます。」は主文</li>
+<li>頭語にあった結語を使う</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>頭語</th>
+<th>結語</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>拝啓</td>
+<td>敬具</td>
+</tr>
+<tr>
+<td>拝復</td>
+<td>敬具</td>
+</tr>
+<tr>
+<td>前略</td>
+<td>草々</td>
+</tr>
+</tbody>
+</table>
+<h3 id="一問一答">一問一答</h3>
+<ul>
+<li>会社の今年度版のカタログ送付状を作成した。
+<ul class="contains-task-list">
+<li>
+<p>正しいものはどれか</p>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox"type="checkbox"> 標題は「今年度版カタログ送付」とした</p>
+<ul>
+<li>『「今年度版カタログ」送付のご案内』とする</li>
+</ul>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox"type="checkbox"> 適当な標題がない場合は、「ご案内」とだけ書く</p>
+<ul>
+<li>受信者がわかりやすいように、必ず標題は具体的に書く</li>
+</ul>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox" checked=""type="checkbox"> 「頼まれていた」をビジネス文書で「ご依頼」に変えた</p>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox"type="checkbox"> 用件のみを伝えたいので「前略」と書いた</p>
+<ul>
+<li>頭語の「拝啓」を使う</li>
+</ul>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox"type="checkbox"> 主文の書き出しは「とりいそぎ」と書く</p>
+<ul>
+<li>「さて」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox" checked=""type="checkbox"> 主文につかう「つきましては」の前は一文字空ける</p>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox" checked=""type="checkbox"> 文末は「まずは」で書き始める</p>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox"type="checkbox"> 「前略」の結語は「敬具」である</p>
+<ul>
+<li>「前略」の結語は「草々」</li>
+</ul>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox"type="checkbox"> 主文は簡潔に書くことが求められるので,箇条書きで書く</p>
+<ul>
+<li>用件をすべて伝えることが大切。わかりやすくあるべきではあるが箇条書きにはしない。箇条書きは「記書き」で書く</li>
+</ul>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox"type="checkbox"> ビジネス文書なので「お願い申し上げます」ではなく「お願いします」と簡単に書く</p>
+<ul>
+<li>丁寧に礼儀正しく書くことが大切「お願い申し上げます」とする</li>
+</ul>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox"type="checkbox"> 結語は頭語に関係なく、すべて「敬具」で統一する</p>
+<ul>
+<li>結語は頭語に合わせて合わせて決める</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h2 id="ビジネス文書作成の目的">ビジネス文書作成の目的</h2>
+<h3 id="社内文書の種類">社内文書の種類</h3>
+<ol>
+<li>通知文書
+<ul>
+<li>営業部長会議のお知らせ/冬季休暇のお知らせ</li>
+</ul>
+</li>
+<li>案内文書
+<ul>
+<li>健康診断の案内/社内購入割引の案内</li>
+</ul>
+</li>
+<li>依頼文書
+<ul>
+<li>広報原稿執筆の依頼/講師派遣の依頼</li>
+</ul>
+</li>
+<li>照会文書
+<ul>
+<li>前年度営業売上の照会/有給取得状況の照会</li>
+</ul>
+</li>
+<li>報告書
+<ul>
+<li>出張報告書/日報</li>
+</ul>
+</li>
+<li>稟議書
+<ul>
+<li>機器購入の伺い/社員雇用の伺い</li>
+</ul>
+</li>
+<li>議事録
+<ul>
+<li>課内会議議事録/役員会議議事録</li>
+</ul>
+</li>
+<li>届け出
+<ul>
+<li>欠勤届/始末書</li>
+</ul>
+</li>
+<li>規定
+<ul>
+<li>就業規則/文書取扱規則</li>
+</ul>
+</li>
+</ol>
+<h3 id="一問一答-1">一問一答</h3>
+<ul>
+<li>社内文書名とその標題（件名）について
+<ul class="contains-task-list">
+<li>
+<p>関連すると思われるものはどれか</p>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox" checked=""type="checkbox"> 通知文書：夏季休暇のお知らせ</p>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox"type="checkbox"> 規定：就業届け</p>
+<ul>
+<li>「就業規則」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox" checked=""type="checkbox"> 報告書：出張報告書</p>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox" checked=""type="checkbox"> 依頼文書：講師派遣の依頼</p>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox" checked=""type="checkbox"> 届け出：始末書</p>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox" checked=""type="checkbox"> 案内文書：健康診断の案内</p>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox"type="checkbox"> 議事録：役員会内容証明</p>
+<ul>
+<li>「役員会議事録」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox"type="checkbox"> 照会文書：有給取得状況の伺い</p>
+<ul>
+<li>「有給取得状況の照会」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox"type="checkbox"> 報告書：営業結果</p>
+<ul>
+<li>「営業報告書」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox" checked=""type="checkbox"> 稟議書：備品購入の伺い</p>
+</li>
+</ul>
+</li>
+</ul>
+<h2 id="文書主義の原則">文書主義の原則</h2>
+<ol>
+<li>証拠として残ること</li>
+<li>性格であること</li>
+<li>一度に多くの人に伝えられること</li>
+</ol>
+<h3 id="一問一答-2">一問一答</h3>
+<ul>
+<li>取引先に注文書を作成したもの
+<ul class="contains-task-list">
+<li>
+<p>適当だと思われるものはどれか</p>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox" checked=""type="checkbox"> 発信番号は「営発第70号」とした</p>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox"type="checkbox"> 発信日時は「8月30日」だけでよい</p>
+<ul>
+<li>令和5年など「年」が必要</li>
+</ul>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox"type="checkbox"> 受信者名は「S物産株式会社」などの会社名だけでよい</p>
+<ul>
+<li>「会社名、役職名、名前」が必要</li>
+</ul>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox"type="checkbox"> 発信者名は文書作成者の名前を書いた</p>
+<ul>
+<li>「会社名と責任者の役職名、名前」を書くこと</li>
+</ul>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox"type="checkbox"> 標題は具体的には本文に書くので「注文書」とだけ書いた</p>
+<ul>
+<li>『「PH-2」のご注文』と書くこと</li>
+</ul>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox"type="checkbox"> 注文書なので、前文は書かず、前略とした</p>
+<ul>
+<li>取引先に提出する文書なので、前文を書かなければならない</li>
+</ul>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox" checked=""type="checkbox"> 前文の次は「さて、このたび」とした</p>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox" checked=""type="checkbox"> 記書きは箇条書きする</p>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox"type="checkbox"> 「以上」は文末に書く</p>
+<ul>
+<li>本文の最後、担当者名の前に書く</li>
+</ul>
+</li>
+<li class="task-list-item enabled">
+<p><input class="task-list-item-checkbox" checked=""type="checkbox"> 担当者名は問い合わせがきたときのために部署と個人名を書く</p>
+</li>
+</ul>
+</li>
+</ul>
+<h2 id="手書きの文書">手書きの文書</h2>
+<ul>
+<li>手書きの文書作成のポイント
+<ol>
+<li>楷書
+<ul>
+<li>解答用紙の枠内に、漢字仮名交じり文で丁寧に書きます。上手な字を求めているわけではありませんが、楷書で、丁寧に書きましょう。</li>
+</ul>
+</li>
+<li>漢字の書き方
+<ul>
+<li>誤字当て字などに注意して書きます。</li>
+</ul>
+</li>
+<li>句点（。）と読点（、）の打ち方
+<ul>
+<li>設問では「読点を打ちなさい」と指示されます。かいとうには基本的に「,」（コンマ）を使って書きます。なかには「、」（テン）で解答する問題もありますので、問題の指示に従って使い分けましょう。</li>
+</ul>
+</li>
+<li>改行
+<ul>
+<li>改行は、文章を読みやすくするためのです。改行がなく続いている文章は読みにくいからです。改行したときは、1文字空けてから書き始めます。Eメールの文面のように、行頭を揃えないようにしましょう。</li>
+</ul>
+</li>
+</ol>
+</li>
+</ul>
+<h3 id="一問一答-3">一問一答</h3>
+<ul>
+<li>
+<p>手書きの文章において適切だと思われるものはどれか</p>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 手書きなので、くずした字で丁寧に書く。
+<ul>
+<li>楷書で書く。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 漢字仮名交じり文で書く。</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 字は下手な字を書かないように注意が必要である。
+<ul>
+<li>上手な字を求めているわけではありません</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 書き終えたら、誤字当て字などに注意して見直す。</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 「読点（,）を打ちなさい」と指示があっても、解答には「、」（テン）に直して書く。
+<ul>
+<li>問題の指示通りに読店（，）を書きます。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 解答に「、」（テン）と書くと減点される。
+<ul>
+<li>減点はされない。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 改行は、行のスペースがいっぱいになったらするものである。
+<ul>
+<li>改行は、文章を読みやすくするためのものです。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 改行をしたときは、一文字空けてから書き始める。</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> すべての行は行頭をそろえるようにする。
+<ul>
+<li>行頭はそろえない</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 正確に書けば、丁寧でなくても失礼にはならない。
+<ul>
+<li>正確に丁寧に書くこと。</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h2 id="常用漢字表と現代表記">常用漢字表と現代表記</h2>
+<h3 id="主な漢字と仮名の書き分け１">主な漢字と仮名の書き分け１</h3>
+<ul>
+<li>「ください」と「下さい」
+<ul>
+<li>「ください」は「～ください」となる場合
+<ul>
+<li>例：ご注意ください</li>
+</ul>
+</li>
+<li>「下さい」は実際にもらう場合
+<ul>
+<li>例：それを下さい</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>「いただく」と「頂く」
+<ul>
+<li>「いただく」は「～していただく」となる場合
+<ul>
+<li>例：ご出席いただく</li>
+</ul>
+</li>
+<li>「頂く」は「頂戴する」「頂上」などの意味を表す場合
+<ul>
+<li>例：物を頂く</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>「いたす」と「致す」
+<ul>
+<li>「いたす」は「謙譲」の意味を表す場合
+<ul>
+<li>例：よろしくお願いいたします</li>
+</ul>
+</li>
+<li>「致す」は「影響を及ぼす」の意味を表す場合
+<ul>
+<li>例：それは、致し方ない</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>「こと」と「事」
+<ul>
+<li>「こと」は抽象的な内容を表す場合
+<ul>
+<li>例：訪問することにしている</li>
+</ul>
+</li>
+<li>「事」は具体的な事例を表す場合
+<ul>
+<li>例：事と次第による</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>「ところ」と「所」
+<ul>
+<li>「ところ」は抽象的な意味で「ところ」を表す場合
+<ul>
+<li>例：ご多忙のところ</li>
+</ul>
+</li>
+<li>「所」は具体的な場所を表す場合
+<ul>
+<li>例：所変われば品変わる</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>「とき」と「時」
+<ul>
+<li>「とき」は「～する場合」と言い換えられる場合
+<ul>
+<li>例：遅刻するときは連絡すること</li>
+</ul>
+</li>
+<li>「時」は「時期」「時刻」「時点」などの意味を表す場合
+<ul>
+<li>例：時は金なり</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h3 id="一問一答-4">一問一答</h3>
+<ul>
+<li>漢字と仮名の使い分けについて、適当なのはどれか
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 訪問する事にしている
+<ul>
+<li>「訪問することにしている」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 事と次第による</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> ご多忙のところ</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> ところ変われば品変わる
+<ul>
+<li>「所変われば品変わる」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 遅刻する時は連絡すること
+<ul>
+<li>「遅刻するときは連絡すること」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> ご注意下さい
+<ul>
+<li>「ご注意ください」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> それをください
+<ul>
+<li>物を指すので「それを下さい」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> ご出席頂く
+<ul>
+<li>「ご出席いただく」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> よろしくお願いいたします</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> それは、致し方ない</li>
+</ul>
+</li>
+</ul>
+<h3 id="主な漢字と仮名の書き分け2">主な漢字と仮名の書き分け2</h3>
+<ul>
+<li>「訳」と「わけ」
+<ul>
+<li>「訳」は「意味」「理由」などの意味で書き表す場合
+<ul>
+<li>例：どういう訳だ</li>
+</ul>
+</li>
+<li>「わけ」は軽い意味として書き表す場合
+<ul>
+<li>例：そういうわけではない</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>「程」と「ほど」
+<ul>
+<li>「程」は「時間・距離の程度」「物事の程度」などの意味で表す
+<ul>
+<li>例：程なく終わる/冗談にもほどがある</li>
+</ul>
+</li>
+<li>「ほど」は「～ぐらい」などの意味で書き表す場合
+<ul>
+<li>例：二日間ほど出張する</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>「物」と「もの」
+<ul>
+<li>「物」は物や慣用の言葉で用いる場合
+<ul>
+<li>例：忘れ物/物事</li>
+</ul>
+</li>
+<li>「もの」は希望・回想の意味を表す場合
+<ul>
+<li>例：未来というものは/学生時代はよく勉強したものだ</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>「確か」と「たしか」
+<ul>
+<li>「確か」は「明確」という意味を表す場合
+<ul>
+<li>例：確かに見たことがある</li>
+</ul>
+</li>
+<li>「たしか」は「不明確」な意味合いが強い場合<!--ここに「たしか」の例を入れる-->
+</li>
+</ul>
+</li>
+<li>「度」と「たび」
+<ul>
+<li>「度」は回数を表す場合
+<ul>
+<li>例：その度ごとに</li>
+</ul>
+</li>
+<li>「たび」は「とき・おり」を表す言葉
+<ul>
+<li>例：このたびは、ありがとうございます</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>「有り難い」と「ありがたい」
+<ul>
+<li>「有り難い」は「ありにくい」という意味を表す場合
+<ul>
+<li>例：世にも有り難い</li>
+</ul>
+</li>
+<li>「ありがたいは」は「感謝」の意味で用いる場合</li>
+</ul>
+</li>
+<li>「共」と「とも」
+<ul>
+<li>「共」は一緒の意味で書き表す場合</li>
+</ul>
+<!--ここに「共」の例-->
+<ul>
+<li>「とも」は軽い意味の語として書き表す場合や「～とともに」と言葉が続く場合
+<ul>
+<li>例：ぜひともお越しください</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h3 id="一問一答-5">一問一答</h3>
+<ul>
+<li>漢字の仮名と使い分けについて適当と思われるものはどれか
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> たしかに見たことがある
+<ul>
+<li>「確かに見たことがある」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> その度ごとに</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> この度は、ありがとうございます
+<ul>
+<li>「このたびは、ありがとうございます」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 世にも有り難い</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> お越しいただき有難うございます
+<ul>
+<li>「お越しいただきありがとうございます」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> ぜひともお越しください</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> そういう訳ではない
+<ul>
+<li>「そういうわけではない」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 三日間ほど休む</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 冗談にもほどがある
+<ul>
+<li>「冗談にも程がある」が正解</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 忘れ物</li>
+</ul>
+</li>
+</ul>
+<h2 id="常用漢字と固有名詞">常用漢字と固有名詞</h2>
+<table>
+<thead>
+<tr>
+<th>地域名</th>
+<th></th>
+<th>都道府県名</th>
+<th>県庁所在地</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>北海道・東北</td>
+<td>１</td>
+<td>北海道（ほっかいどう）</td>
+<td>札幌（さっぽろ）市</td>
+</tr>
+<tr>
+<td></td>
+<td>２</td>
+<td>青森県（あおもり）</td>
+<td>青森（あおもり）市</td>
+</tr>
+<tr>
+<td></td>
+<td>３</td>
+<td>岩手県（いわて）</td>
+<td>盛岡（もりおか）市</td>
+</tr>
+<tr>
+<td></td>
+<td>４</td>
+<td>宮城県（みやぎ）</td>
+<td>仙台（せんだい）市</td>
+</tr>
+<tr>
+<td></td>
+<td>５</td>
+<td>秋田県（あきた）</td>
+<td>秋田（あきた）市</td>
+</tr>
+<tr>
+<td></td>
+<td>６</td>
+<td>山形県（やまがた）</td>
+<td>山形（やまがた）市</td>
+</tr>
+<tr>
+<td></td>
+<td>７</td>
+<td>福島県（ふくしま）</td>
+<td>福島（ふくしま）市</td>
+</tr>
+<tr>
+<td>関東</td>
+<td>８</td>
+<td>茨城県（いばらき）</td>
+<td>水戸（みと）市</td>
+</tr>
+<tr>
+<td></td>
+<td>９</td>
+<td>栃木（とちぎ）</td>
+<td>宇都宮（うつのみや）市</td>
+</tr>
+<tr>
+<td></td>
+<td>１０</td>
+<td>群馬県（ぐんま）</td>
+<td>前橋（まえばし）市</td>
+</tr>
+<tr>
+<td></td>
+<td>１１</td>
+<td>埼玉県（さいたま）</td>
+<td>さいたま市</td>
+</tr>
+<tr>
+<td></td>
+<td>１２</td>
+<td>千葉県（ちば）</td>
+<td>千葉（ちば）市</td>
+</tr>
+<tr>
+<td></td>
+<td>１３</td>
+<td>東京都（とうきょう）</td>
+<td>新宿（しんじゅく）区</td>
+</tr>
+<tr>
+<td></td>
+<td>１４</td>
+<td>神奈川県（かながわ）</td>
+<td>横浜（よこはま）市</td>
+</tr>
+<tr>
+<td>甲信越・北陸</td>
+<td>１５</td>
+<td>新潟県（にいがた）</td>
+<td>新潟（にいがた）市</td>
+</tr>
+<tr>
+<td></td>
+<td>１６</td>
+<td>富山県（とやま）</td>
+<td>富山（とやま）市</td>
+</tr>
+<tr>
+<td></td>
+<td>１７</td>
+<td>石川県（いしかわ）</td>
+<td>金沢（かなざわ）市</td>
+</tr>
+<tr>
+<td></td>
+<td>１８</td>
+<td>福井県（ふくい）</td>
+<td>福井（ふくい）市</td>
+</tr>
+<tr>
+<td></td>
+<td>１９</td>
+<td>山梨県（やまなし）</td>
+<td>甲府（こうふ）市</td>
+</tr>
+<tr>
+<td></td>
+<td>２０</td>
+<td>長野県（ながの）</td>
+<td>長野（ながの）市</td>
+</tr>
+<tr>
+<td>東海</td>
+<td>２１</td>
+<td>岐阜県（ぎふ）</td>
+<td>岐阜（ぎふ）市</td>
+</tr>
+<tr>
+<td></td>
+<td>２２</td>
+<td>静岡県（しずおか）</td>
+<td>静岡（しずおか）市</td>
+</tr>
+<tr>
+<td></td>
+<td>２３</td>
+<td>愛知県（あいち）</td>
+<td>名古屋（なごや）市</td>
+</tr>
+<tr>
+<td>近畿</td>
+<td>２４</td>
+<td>三重県（みえ）</td>
+<td>津（つ）市</td>
+</tr>
+<tr>
+<td></td>
+<td>２５</td>
+<td>滋賀県（しが）</td>
+<td>大津（おおつ）市</td>
+</tr>
+<tr>
+<td></td>
+<td>２６</td>
+<td>京都府（きょうと）</td>
+<td>京都（きょうと）市</td>
+</tr>
+<tr>
+<td></td>
+<td>２７</td>
+<td>大阪府（おおさか）</td>
+<td>大阪（おおさか）市</td>
+</tr>
+<tr>
+<td></td>
+<td>２８</td>
+<td>兵庫県（ひょうご）</td>
+<td>神戸（こうべ）市</td>
+</tr>
+<tr>
+<td></td>
+<td>２９</td>
+<td>奈良県（なら）</td>
+<td>奈良（なら）市</td>
+</tr>
+<tr>
+<td></td>
+<td>３０</td>
+<td>和歌山県（わかやま）</td>
+<td>和歌山（わかやま）市</td>
+</tr>
+<tr>
+<td>中国・四国</td>
+<td>３１</td>
+<td>鳥取県（とっとり）</td>
+<td>鳥取（とっとり）市</td>
+</tr>
+<tr>
+<td></td>
+<td>３２</td>
+<td>島根県（しまね）</td>
+<td>松江（まつえ）市</td>
+</tr>
+<tr>
+<td></td>
+<td>３３</td>
+<td>岡山県（おかやま）</td>
+<td>岡山（おかやま）市</td>
+</tr>
+<tr>
+<td></td>
+<td>３４</td>
+<td>広島県（ひろしま）</td>
+<td>広島（ひろしま）市</td>
+</tr>
+<tr>
+<td></td>
+<td>３５</td>
+<td>山口県（やまぐち）</td>
+<td>山口（やまぐち）市</td>
+</tr>
+<tr>
+<td></td>
+<td>３６</td>
+<td>徳島県（とくしま）</td>
+<td>徳島（とくしま）市</td>
+</tr>
+<tr>
+<td></td>
+<td>３７</td>
+<td>香川県（かがわ）</td>
+<td>高松（たかまつ）市</td>
+</tr>
+<tr>
+<td></td>
+<td>３８</td>
+<td>愛媛県（えひめ）</td>
+<td>松山（まつやま）市</td>
+</tr>
+<tr>
+<td></td>
+<td>３９</td>
+<td>高知県（こうち）</td>
+<td>高知（こうち）市</td>
+</tr>
+<tr>
+<td>九州・沖縄</td>
+<td>４０</td>
+<td>福岡県（ふくおか）</td>
+<td>福岡（ふくおか）市</td>
+</tr>
+<tr>
+<td></td>
+<td>４１</td>
+<td>佐賀県（さが）</td>
+<td>佐賀（さが）市</td>
+</tr>
+<tr>
+<td></td>
+<td>４２</td>
+<td>長崎県（ながさき）</td>
+<td>長崎（ながさき）市</td>
+</tr>
+<tr>
+<td></td>
+<td>４３</td>
+<td>熊本県（くまもと）</td>
+<td>熊本（くまもと）市</td>
+</tr>
+<tr>
+<td></td>
+<td>４４</td>
+<td>大分県（おおいた）</td>
+<td>大分（おおいた）市</td>
+</tr>
+<tr>
+<td></td>
+<td>４５</td>
+<td>宮崎県（みやざき）</td>
+<td>宮崎（みやざき）市</td>
+</tr>
+<tr>
+<td></td>
+<td>４６</td>
+<td>鹿児島県（かごしま）</td>
+<td>鹿児島（かごしま）市</td>
+</tr>
+<tr>
+<td></td>
+<td>４７</td>
+<td>沖縄県（おきなわ）</td>
+<td>那覇（なは）市</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="ビジネス用語と現代表記">ビジネス用語と現代表記</h2>
+<h3 id="常用漢字表と現代表記-1">常用漢字表と現代表記</h3>
+<p>常用漢字とは「法令、公用文書、新聞、雑誌、放送など、一般の社会生活において、現代の国語を書き表す場合の漢字使用の目安を示すもの」（「常用漢字表」平成22年11月30日内閣告示）です。漢字を使った情報交換を円滑に行うために、このような目安が必要になります。<br>
+　例えば、「バスにのって通がくします。」のような書き表し方はしません。「バスにのって通学します。」のように、常用漢字表に沿って伝わりやすく書き表します。<br>
+　年賀状の文例を用いて、「常用漢字表」に基づいた現代表記に書き換えます。 <br>
+　「ご挨拶」「お慶び」「何卒」「宜しく」は間違いではないですが、現在では、すべての旧表記です。ただし、儀礼的な文書や年賀状などでは、この表記が使用されています。</p>
+<ul>
+<li>
+<p>例１<br>
+謹賀新年 <br>
+初春をお迎えのこととお慶び申し上げます。 <br>
+　↓<br>
+謹賀新年 <br>
+初春をお迎えのこととお喜び申し上げます。</p>
+</li>
+<li>
+<p>例２<br>
+賀正<br>
+謹んで初春のご挨拶申し上げます。<br>
+　↓ <br>
+賀正<br>
+謹んで初春のごあいさつ申し上げます。</p>
+</li>
+<li>
+<p>例３
+本年も何卒宜しくお願い申し上げます。<br>
+　↓<br>
+本年もなにとぞよろしくお願い申し上げます。</p>
+</li>
+</ul>
+<h3 id="一問一答-6">一問一答</h3>
+<ul>
+<li>「常用漢字表」に基づいた現代表記の文章について適当なものはどれか
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 就職試験を受けに行きます。</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 毎日、車通きんをしています。
+<ul>
+<li>「通勤」にする。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 毎あさ、コーヒーを飲みます。
+<ul>
+<li>「毎朝」にする。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 週末は旅行に行きます。</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 授業でノートを使う。</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 年頭のご挨拶を申し上げます。
+<ul>
+<li>「ごあいさつ」にする。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 新年をお迎えのこととお慶び申し上げます。
+<ul>
+<li>「お喜び」にする。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 今後とも何卒よろしくお願い申し上げます。
+<ul>
+<li>「なにとぞ」にする。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 来年も宜しくお願いいたします。
+<ul>
+<li>「よろしく」にする。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 初春をお迎えのこととお慶び申し上げます。</li>
+</ul>
+</li>
+</ul>
+<h2 id="ビジネス用語の漢字">ビジネス用語の漢字</h2>
+<h3 id="業種名">業種名</h3>
+<p>商社、製造業、小売業、卸売業、情報機器、情報通信、金融業（銀行、証券会社、生命保険、損害保険、信販）、自動車、旅客鉄道、運輸、物流、流通、観光、旅行代理店、外食、衣料繊維、百貨店、建設業、住宅販売、不動産、衣料品メーカー、新聞紙、通信社、放送業、出版社、印刷社、事務機器販売、人材教育など</p>
+<h3 id="会社の役職名">会社の役職名</h3>
+<p>代表取締役、社長、専務、常務、部長、次長、課長、係長、本部長、支店長、工場長、部長代理など</p>
+<h3 id="会社の部署名">会社の部署名</h3>
+<p>営業部、総務部、人事部、企画開発部、製造部、財務部、管理部、仕入部、販売促進部、広告宣伝部、営業課、経理課、経営企画課、福利厚生課、庶務課など\</p>
+<ul>
+<li>社長
+<ul>
+<li>営業部
+<ul>
+<li>営業一課</li>
+<li>営業二課</li>
+</ul>
+</li>
+<li>総務部
+<ul>
+<li>経理課</li>
+<li>厚生課</li>
+</ul>
+</li>
+<li>人事部
+<ul>
+<li>人事課</li>
+<li>教育課</li>
+</ul>
+</li>
+<li>企画開発部
+<ul>
+<li>経営企画課</li>
+<li>開発研究科</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h3 id="一問一答-7">一問一答</h3>
+<ul class="contains-task-list">
+<li>会社の部署名の漢字への書き換えについて、適当とおもわれるものはどれ</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> ソウム部＝総務部</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> キカク部＝規格部
+<ul>
+<li>企画部が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> ヒショ部＝秘書部</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> エイギョウ部＝営業部</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> フクリコウセイ部＝複利校正部
+<ul>
+<li>福利厚生部が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> カンリ部＝監理部
+<ul>
+<li>管理部が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> ジンジ部＝人次部
+<ul>
+<li>人事部が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> コウコクセンデン部＝公告宣伝部
+<ul>
+<li>広告宣伝部が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> ハンバイソクシン部＝販売促進部</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> ショム課＝処務課
+<ul>
+<li>庶務課が正しい</li>
+</ul>
+</li>
+</ul>
+<h2 id="注文書">注文書</h2>
+<h3 id="一問一答-8">一問一答</h3>
+<ul class="contains-task-list">
+<li>注文書を作成する際に注意することとして適当と思われるものはどれか</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 発信日付は、空白にしておく
+<ul>
+<li>発信日付は書かなくてはいけない</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 受信者名は、「会社名」を書く
+<ul>
+<li>注文先の「会社名」「担当者名」も書く</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 「件名」は「注文」と書けばよい
+<ul>
+<li>「○○のご注文」とする</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 社外文書なので、「頭語」は「拝啓」を使用した</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 相手は会社なので、前文は「貴社ますますご発展のこととお喜び申し上げます。」とした</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 「さて」を書くときは、改行し、一文字空ける</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 「結語」は「拝復」にした
+<ul>
+<li>「敬具」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 「下記の通り」と書けば、「記」は書かなくてよい
+<ul>
+<li>「下記の通り」と「記」はセットでなければならない</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 「記書き」は箇条書きを使うと丁寧さに欠けるのでよくない
+<ul>
+<li>箇条書きがわかりやすい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 「担当者」の名前は「以上」の前に書く
+<ul>
+<li>「以上」の後ろに書くのが正しい</li>
+</ul>
+</li>
+</ul>
+<h2 id="通知文書">通知文書</h2>
+<h3 id="一問一答-9">一問一答</h3>
+<ul class="contains-task-list">
+<li>「通知文書」について適当と思われるものはどれか</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 通知文書は、会社や上司からの指示や通知をするための文書である</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 文書は情報なので、受け取った通知文書を読むことも仕事である</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 通知文書で受けた指示は口頭での支持ではないので、期限までに提出しなくてもよい
+<ul>
+<li>指示の期限は守らなければいけない</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 営業担当者全員に送る通知文書の宛て名は、「営業担当者ご一同様」とする
+<ul>
+<li>「営業担当者各位」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 毎月ある営業担当者会議の場合は、標題（件名）に「（毎月）」と記載する
+<ul>
+<li>毎月がある場合、「定例」とする</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 箇条書きで書く場合は、「日時」「場所」の順に書く</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 「資料」と書けば、持参する資料は参加者が自分で判断して持参する
+<ul>
+<li>「資料」と書くだけでなく、「配布済み」「送付済み」「配信済み」などと書くことが丁寧である</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 追記する事項があれば「以上」の後に加える
+<ul>
+<li>「以上」の後に追加事項を加えることはできない</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 通知文書には社内ビジネス活動を円滑にするための文書なので簡潔に読みやすくする</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 「通知文書」を送った後は、見ているか確認のメールを入れるようにしている
+<ul>
+<li>各担当者が確認して返信してくるので、再度メールを入れる必要はない</li>
+</ul>
+</li>
+</ul>
+<h2 id="案内文書">案内文書</h2>
+<h3 id="一問一答-10">一問一答</h3>
+<ul class="contains-task-list">
+<li>「案内文書」を作成する際に、丁寧な表現に書き換えた内容である。適当と思われるものはどれか</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 健康に過ごしていることと思います→ご健康と存じます
+<ul>
+<li>「ご健勝のこととお喜び申し上げます」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 日頃は特別の→日頃は格別の</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> ごひいきをくれて→ごひいきをいただき
+<ul>
+<li>「ご案内を賜り」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 皆さん方のひきたてのおかげでと→皆様方の引き立てのおかげさまと
+<ul>
+<li>「皆様方のお引き立てのたまものと」</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 深く感謝します→陳謝いたします
+<ul>
+<li>「深く感謝申し上げます」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> ついては→つきましては</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> ぜひとも当館で迎えてもらいたく→ぜひとも当館で迎えられていただきたく
+<ul>
+<li>「ぜひとも当館でお迎えいただきたく」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> スタッフ全員→スタッフ一同</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 心から待ってます→心から待って申し上げます
+<ul>
+<li>「心からお待ち申し上げております」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> まずは、案内します→まずは、ご案内申し上げます</li>
+</ul>
+<h2 id="現代仮名遣いの用い方">現代仮名遣いの用い方</h2>
+<h3 id="ぢづを用いる仮名遣い">「ぢ・づ」を用いる仮名遣い</h3>
+<ol>
+<li>「ぢ」を用いる仮名遣いの例
+<ul>
+<li>「底力」は、「そこ」と「ちから」が一つになった語
+<ul>
+<li>仮名では「そこぢから」</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>「づ」を用いる仮名遣いの例
+<ul>
+<li>「小包」は、「こ」と「つつみ」が一つになった語
+<ul>
+<li>仮名では「こづつみ」</li>
+</ul>
+</li>
+</ul>
+</li>
+</ol>
+<h3 id="現代仮名遣いの書き表し方">現代仮名遣いの書き表し方</h3>
+<table>
+<thead>
+<tr>
+<th>「じ・ず」の場合</th>
+<th>例外的に「ぢ・づ」を用いる場合</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>にちじ</td>
+<td><strong>1. 二音組み合わせの場合</strong></td>
+</tr>
+<tr>
+<td>じめん（地面）</td>
+<td>まぢか（間近）</td>
+</tr>
+<tr>
+<td>せかいじゅう＜せかいぢゅうも可＞（世界中）</td>
+<td>こ（小）ぢんまり</td>
+</tr>
+<tr>
+<td>おとずれる（訪れる）</td>
+<td>ちかぢか（近々）</td>
+</tr>
+<tr>
+<td>つまずく</td>
+<td>そこぢから（底力）</td>
+</tr>
+<tr>
+<td>さしずめ</td>
+<td>いれぢえ（入れ知恵）</td>
+</tr>
+<tr>
+<td>ひとり（一人）ずつ</td>
+<td>うら（裏）づける</td>
+</tr>
+<tr>
+<td>ゆうずう（融通）</td>
+<td>こづつみ（小包）</td>
+</tr>
+<tr>
+<td>りゃくず（りゃくず）</td>
+<td>つねづね（常々）</td>
+</tr>
+<tr>
+<td>ひざまずく</td>
+<td>こころづ（心尽）くし</td>
+</tr>
+<tr>
+<td>いなずま＜いなづまも可＞（稲妻）</td>
+<td>もと（基）づく</td>
+</tr>
+<tr>
+<td>かたず</td>
+<td></td>
+</tr>
+<tr>
+<td>きずな</td>
+<td><strong>2. 同音が続く場合</strong></td>
+</tr>
+<tr>
+<td>さかずき（杯）</td>
+<td>つづ（続）く</td>
+</tr>
+<tr>
+<td>ほおずき</td>
+<td>ちぢ（縮）む</td>
+</tr>
+</tbody>
+</table>
+<h3 id="一問一答-11">一問一答</h3>
+<ul class="contains-task-list">
+<li>現代仮名遣いとして適当と思われるものはどれか</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> ひとりづつ
+<ul>
+<li>「ひとりずつ」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> ゆうづう</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> じめん</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> りゃくづ
+<ul>
+<li>「りゃくず」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> きづな
+<ul>
+<li>「きずな」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> まぢか</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> うらずける
+<ul>
+<li>「うらづける」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> いれじえ
+<ul>
+<li>「いれぢえ」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> ちぢむ</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> つねづね</li>
+</ul>
+<h2 id="送り仮名の付け方">送り仮名の付け方</h2>
+<h3 id="送り仮名の基本的な付け方一覧">送り仮名の基本的な付け方一覧</h3>
+<ol>
+<li>活用のある語</li>
+</ol>
+<ul>
+<li>例：生きる、考える、助ける、書く、補う</li>
+</ul>
+<ol start="2">
+<li>「か」「やか」「らか」を含む形容動詞は、その音節から送る</li>
+</ol>
+<ul>
+<li>例：穏やかだ、暖かだ、滑らかだ</li>
+</ul>
+<ol start="3">
+<li>語幹が「し」で終わる形容詞は、「し」から送る</li>
+</ol>
+<ul>
+<li>例：珍しい、悔しい、著しい</li>
+</ul>
+<ol start="4">
+<li>複合語の送り仮名</li>
+</ol>
+<ul>
+<li>例：申し込む、長引く、取り合い、手渡し、早起き、立ち居振る舞い、軽々しい</li>
+</ul>
+<ol start="5">
+<li>その他</li>
+</ol>
+<ul>
+<li>例：明るい、和らぐ、及ぼす、起きる、必ず</li>
+</ul>
+<h3 id="一問一答-12">一問一答</h3>
+<ul class="contains-task-list">
+<li>新送り仮名の付け方について、適当なものはどれか</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> たのもしい　＝　頼のもしい
+<ul>
+<li>「頼もしい」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> よろこばしい　＝　喜こばしい
+<ul>
+<li>「喜ばしい」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> かがやかしい　＝　輝かしい</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> いさましい　＝　勇さましい
+<ul>
+<li>「勇ましい」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> おしい　＝　惜しい</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> いちじるしい　＝　著しい</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> くやしい　＝　悔やしい
+<ul>
+<li>「悔しい」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> めずらしい　＝　珍しい</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> かるがるしい　＝　軽々しい</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> ききぐるしい　＝　聞き苦るしい
+<ul>
+<li>「聞き苦しい」が正しい</li>
+</ul>
+</li>
+</ul>
+<h2 id="片仮名の書き方">片仮名の書き方</h2>
+<h3 id="片仮名の書き方-1">片仮名の書き方</h3>
+<p>片仮名の書き方には。日本工業標準調査会が定める日本の国家標準の一つであるJIS（日本工業規格）の規格表の様式及び作成方法（規格番号：JISZ8301）によると、アルファベットをカタカナで表記する場合、「2音の用語は長音符号を付け、3音以上の場合は長音符号を省く」というルールが定められている。</p>
+<ol>
+<li>日本工業規格（JIS）の用語は「－」をとる</li>
+</ol>
+<ul>
+<li>「エレベータ」「センサ」「コンピュータ」「プリンタ」「クーラ」「ロッカ」「ブザ」「モータ」「スピーカ」</li>
+</ul>
+<ol start="2">
+<li>外来語でも、日本語で成り立っているものは平仮名で書く</li>
+</ol>
+<ul>
+<li>「さらさ（更紗）」「たばこ」「かっぱ（外套）」「きせる（煙管）」「じばん/じゅばん（襦袢）」</li>
+</ul>
+<ol start="3">
+<li>ヴァ・ヴィ・ヴ・ヴェ・ヴォ/パ・ピ・プ・ペ・ポ</li>
+</ol>
+<ul>
+<li>「バイオリン」→「ヴァイオリン」</li>
+<li>「ボキャブラリー」→「ヴォキャブラリー」</li>
+</ul>
+<p>外来語、外国語の地名・人名などは片仮名で表記する。<br>
+　漢字やひらがなで表記できる言葉でも、あえてカタカナで表記することもあります。<br>
+　カタカナ表記することによって、文章にリズム感が生まれます。<br>
+文章を軽快な印象にしたいときやキャッチコピーなどで使用するのに適しています。</p>
+<h3 id="一問一答-13">一問一答</h3>
+<ul class="contains-task-list">
+<li>片仮名の書き方として、適当なものはどれか</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> コンピュータ</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> ボキャブラリー
+<ul>
+<li>「ヴォキャブラリー」が正しい。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> クーラ</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> ロッカー
+<ul>
+<li>「ロッカ」が正しい。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> スピーカー
+<ul>
+<li>「スピーカ」が正しい。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> プリンタ</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> センサー
+<ul>
+<li>「センサ」が正しい。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> バイオリン
+<ul>
+<li>「ヴァイオリン」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> モータ</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> エレベータ</li>
+</ul>
+<h3 id="読み手にやさしい文章を書く">読み手にやさしい文章を書く</h3>
+<p>読み手が理解しやすい文章を書くためのポイント</p>
+<ul>
+<li>主語は、できるだけ文頭に置く。</li>
+<li>主語と述語は、近くに書く。長い文は2つに分けることで主語と述語を近づけるとよい。</li>
+<li>結論を書いてから、理由・説明を書く。</li>
+<li>文末を統一する。原則として「である調」で統一する。</li>
+<li>1行の字数は、30～35字にする。</li>
+<li>1つの文には1つの事象だけを入れ、文はなるべく短くしてメリハリをつける。</li>
+</ul>
+<h2 id="数字の書き表し方">数字の書き表し方</h2>
+<h3 id="算用数字と漢数字の書き表し方">算用数字と漢数字の書き表し方</h3>
+<p>ビジネス文書は、左横書きです。<br>
+　原則、数量（日数や年数）や順序などの具体的な数字は「10人」「20個」のように算用数字を使う。<br>
+　しかし、違う意味を表すときは、例外として漢数字で書く。</p>
+<ul>
+<li>
+<p>算用数字を用いる</p>
+<ul>
+<li>数字は左書きなので原則算用数字を使います。<br>
+「１・２・３・…」</li>
+</ul>
+</li>
+<li>
+<p>漢数字を用いる</p>
+<ol>
+<li>地名・人名・会社名・建物名・書名
+<ul>
+<li>四国・九州・三木課長・三省堂書店・三千院</li>
+</ul>
+</li>
+<li>数（概数）を表す
+<ul>
+<li>二，三日・数十名</li>
+</ul>
+</li>
+<li>慣用的な語
+<ul>
+<li>一般的・一部分・一言一句・第一印象・一斉閉店</li>
+</ul>
+</li>
+<li>「ひと」「ふた」「み」などと読むとき
+<ul>
+<li>一つ・二つ・三つ子・一休み</li>
+</ul>
+</li>
+</ol>
+</li>
+</ul>
+<h3 id="一問一答-14">一問一答</h3>
+<ul class="contains-task-list">
+<li>文章内の数字の書き方について、適当なものはどれか</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> いつも出社は始業時間の五分前に出社する。
+<ul>
+<li>「５分前」が正しい。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 同僚は４，５日会社を休んでいる。
+<ul>
+<li>「四，五日」が正しい。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 私は出社して八年になる。
+<ul>
+<li>「８年」が正しい。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 今年の新入社員は、九州出身者が多い。</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 会議は２時に始まる。</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 今月の残業時間は合計６時間である。</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 資料の作成期限まで２，３日しかない。
+<ul>
+<li>「二，三日」が正しい。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 一般的なあいさつ文を作成した。</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 今年の夏季休暇は、会社は一斉休暇とするらしい。</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 次の出張は、四国に行く。</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 小数点以下は、４捨５入する。
+<ul>
+<li>「四捨五入」が正しい。</li>
+</ul>
+</li>
+</ul>
+<h2 id="難易度の高い読み方１">難易度の高い読み方１</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>漢字</th>
+<th>読み方</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>い</td>
+<td>委任状</td>
+<td>いにんじょう</td>
+</tr>
+<tr>
+<td></td>
+<td>異論</td>
+<td>いろん</td>
+</tr>
+<tr>
+<td>う</td>
+<td>右往左往</td>
+<td>うおうさおう</td>
+</tr>
+<tr>
+<td>え</td>
+<td>会釈</td>
+<td>えしゃく</td>
+</tr>
+<tr>
+<td></td>
+<td>円滑</td>
+<td>えんかつ</td>
+</tr>
+<tr>
+<td>か</td>
+<td>画期的</td>
+<td>かっきてき</td>
+</tr>
+<tr>
+<td></td>
+<td>過渡期</td>
+<td>かとき</td>
+</tr>
+<tr>
+<td></td>
+<td>冠婚葬祭</td>
+<td>かんこんそうさい</td>
+</tr>
+<tr>
+<td>き</td>
+<td>休憩</td>
+<td>きゅうけい</td>
+</tr>
+<tr>
+<td>け</td>
+<td>慶弔</td>
+<td>けいちょう</td>
+</tr>
+<tr>
+<td></td>
+<td>迎合</td>
+<td>げいごう</td>
+</tr>
+<tr>
+<td></td>
+<td>懸念</td>
+<td>けねん</td>
+</tr>
+<tr>
+<td></td>
+<td>顕著</td>
+<td>けんちょ</td>
+</tr>
+<tr>
+<td>こ</td>
+<td>恒例</td>
+<td>こうれい</td>
+</tr>
+<tr>
+<td>し</td>
+<td>示唆</td>
+<td>しさ</td>
+</tr>
+<tr>
+<td></td>
+<td>所期の目的</td>
+<td>しょきのもくてき</td>
+</tr>
+<tr>
+<td></td>
+<td>慎重</td>
+<td>しんちょう</td>
+</tr>
+<tr>
+<td></td>
+<td>成就</td>
+<td>じょうじゅ</td>
+</tr>
+<tr>
+<td></td>
+<td>新機軸</td>
+<td>しんきじく</td>
+</tr>
+<tr>
+<td></td>
+<td>審議</td>
+<td>しんぎ</td>
+</tr>
+<tr>
+<td>す</td>
+<td>遂行</td>
+<td>すいこう</td>
+</tr>
+<tr>
+<td></td>
+<td>出納</td>
+<td>すいとう</td>
+</tr>
+<tr>
+<td>せ</td>
+<td>是正</td>
+<td>ぜせい</td>
+</tr>
+<tr>
+<td></td>
+<td>是々非々</td>
+<td>ぜぜひひ</td>
+</tr>
+<tr>
+<td>そ</td>
+<td>措置</td>
+<td>そち</td>
+</tr>
+<tr>
+<td>た</td>
+<td>打開策</td>
+<td>だかいさく</td>
+</tr>
+<tr>
+<td></td>
+<td>妥協</td>
+<td>だきょう</td>
+</tr>
+<tr>
+<td>は</td>
+<td>万全</td>
+<td>ばんぜん</td>
+</tr>
+<tr>
+<td></td>
+<td>暴露</td>
+<td>ばくろ</td>
+</tr>
+<tr>
+<td></td>
+<td>凡例</td>
+<td>はんれい</td>
+</tr>
+<tr>
+<td>ふ</td>
+<td>赴任</td>
+<td>ふにん</td>
+</tr>
+<tr>
+<td>ほ</td>
+<td>暴落</td>
+<td>ぼうらく</td>
+</tr>
+<tr>
+<td></td>
+<td>発起人</td>
+<td>ほっきにん</td>
+</tr>
+<tr>
+<td></td>
+<td>発足</td>
+<td>ほっそく</td>
+</tr>
+<tr>
+<td>む</td>
+<td>矛盾</td>
+<td>むじゅん</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="一問一答-15">一問一答</h3>
+<ul class="contains-task-list">
+<li>漢字の読み方について、適当と思われるものはどれか</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 打開策　＝　だかいさく</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 凡例　＝　ぼんれい
+<ul>
+<li>「はんれい」が正しい。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 赴任　＝　ふにん</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 示唆　＝　しき
+<ul>
+<li>「しさ」が正しい。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 成就　＝　せいじゅ
+<ul>
+<li>「じょうじゅ」が正しい。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 遂行　＝　たいこう
+<ul>
+<li>「すいこう」が正しい。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 出納　＝　すいとう</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 是正　＝　ぜっしょう
+<ul>
+<li>「ぜせい」が正しい。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 暴露　＝　ぼうろ
+<ul>
+<li>「ばくろ」が正しい。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 審議　＝　しんぎ</li>
+</ul>
+<h2 id="難易度の高い読み方２">難易度の高い読み方２</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>漢字</th>
+<th>読み方</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>あ</td>
+<td><strong>哀悼の微意</strong>を表す</td>
+<td>あいとうのびい</td>
+</tr>
+<tr>
+<td>い</td>
+<td>委員を<strong>委嘱</strong> される。</td>
+<td>いしょく</td>
+</tr>
+<tr>
+<td>お</td>
+<td><strong>悪寒</strong>がする</td>
+<td>おかん</td>
+</tr>
+<tr>
+<td>き</td>
+<td>内容を<strong>吟味</strong>する</td>
+<td>ぎんみ</td>
+</tr>
+<tr>
+<td>し</td>
+<td>意見の<strong>衝突</strong></td>
+<td>しょうとつ</td>
+</tr>
+<tr>
+<td></td>
+<td>将来を<strong>嘱望</strong>される</td>
+<td>しょくぼう</td>
+</tr>
+<tr>
+<td>せ</td>
+<td><strong>折衷</strong>案</td>
+<td>せっちゅう</td>
+</tr>
+<tr>
+<td>こ</td>
+<td><strong>更迭</strong>人事</td>
+<td>こうてつ</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>口頭試問</strong></td>
+<td>こうとうしもん</td>
+</tr>
+<tr>
+<td>せ</td>
+<td><strong>千載一遇</strong>のチャンス</td>
+<td>せんざいいちぐう</td>
+</tr>
+<tr>
+<td></td>
+<td>業者と<strong>折衝</strong>する</td>
+<td>せっしょう</td>
+</tr>
+<tr>
+<td>そ</td>
+<td>貸し借りを<strong>相殺</strong>する</td>
+<td>そうさい</td>
+</tr>
+<tr>
+<td>こ</td>
+<td><strong>懇談会</strong>を開く</td>
+<td>こんだんかい</td>
+</tr>
+<tr>
+<td>さ</td>
+<td><strong>早急</strong>に検討する</td>
+<td>さっきゅう</td>
+</tr>
+<tr>
+<td>し</td>
+<td><strong>事後承諾</strong>を取る</td>
+<td>じごしょうだく</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>自業自得</strong></td>
+<td>じごうじとく</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>示唆</strong>を与える</td>
+<td>しさ</td>
+</tr>
+<tr>
+<td></td>
+<td>信用の<strong>失墜</strong></td>
+<td>しっつい</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>疾病</strong></td>
+<td>しっぺい</td>
+</tr>
+<tr>
+<td></td>
+<td>目標が<strong>成就</strong>する</td>
+<td>じょうじゅ</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>周到</strong>な準備</td>
+<td>しゅうとう</td>
+</tr>
+<tr>
+<td></td>
+<td>仕事に<strong>精進</strong>する</td>
+<td>しょうじん</td>
+</tr>
+<tr>
+<td>は</td>
+<td>文書の<strong>廃棄</strong></td>
+<td>はいき</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>発症</strong>の地</td>
+<td>はっしょう</td>
+</tr>
+<tr>
+<td>ひ</td>
+<td><strong>卑近</strong>な例</td>
+<td>ひきん</td>
+</tr>
+<tr>
+<td>ふ</td>
+<td><strong>不謹慎</strong>な態度</td>
+<td>ふきんしん</td>
+</tr>
+<tr>
+<td></td>
+<td>単身<strong>赴任</strong></td>
+<td>ふにん</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>扶養控除</strong></td>
+<td>ふようこうじょ</td>
+</tr>
+<tr>
+<td></td>
+<td>会議が<strong>紛糾</strong>する</td>
+<td>ふんきゅう</td>
+</tr>
+<tr>
+<td>ほ</td>
+<td>自由<strong>奔放</strong></td>
+<td>ほんぽう</td>
+</tr>
+<tr>
+<td>ゆ</td>
+<td><strong>優柔不断</strong>な態度</td>
+<td>ゆうじゅうふだん</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>由緒</strong>を尋ねる</td>
+<td>ゆうしょ（ゆいしょ）</td>
+</tr>
+<tr>
+<td></td>
+<td>一刻の<strong>猶予</strong>もない</td>
+<td>ゆうよ</td>
+</tr>
+<tr>
+<td>り</td>
+<td><strong>流言飛語</strong></td>
+<td>りゅうげんひご</td>
+</tr>
+<tr>
+<td>る</td>
+<td>広く<strong>流布</strong>されているうわさ</td>
+<td>るふ</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="一問一答-16">一問一答</h3>
+<ul class="contains-task-list">
+<li>漢字の読み方について適当なもの</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 優柔不断　＝　ゆうなんふだん
+<ul>
+<li>「ゆうじゅうふだん」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 扶養控除　＝　ふようこうじょ</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 自由奔放　＝　じゆうそうほう
+<ul>
+<li>「じゆうほんぽう」が正しい。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 由緒を尋ねる　＝　ゆうしょをたずねる
+<ul>
+<li>「ゆいしょ」の読み方もある</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 一刻の猶予もない　＝　いっこくのそうよもない
+<ul>
+<li>「ゆうよ」もないが正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 更迭人事　＝　こうそうじんじ
+<ul>
+<li>「こうてつじんじ」が正しい</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 業者と折衝する　＝　ぎょうしゃとせっしょうする</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 取引先からの相殺依頼を受ける　＝　そうさいいらい</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 千載一遇のチャンス　＝　せんそういちぐう
+<ul>
+<li>「せんざいいちぐう」が正しい。</li>
+</ul>
+</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 折衷案　＝　せっしょうあん
+<ul>
+<li>「せっちゅうあん」が正しい</li>
+</ul>
+</li>
+</ul>
+<h2 id="句読点の付け方">句読点の付け方</h2>
+<h3 id="句読点の付け方-1">句読点の付け方</h3>
+<h4 id="句点">句点</h4>
+<p>句点「丸（。）」は一つの文を完全に使い切ったところに付けます。</p>
+<h4 id="読点">読点</h4>
+<p>読点「コンマ（  ，）・テン（、）」は文の中で言葉の切れと続きをはっきりさせるために付ける。</p>
+<ol>
+<li>主題の語の後ろ
+<ul>
+<li>例：当社は，来年には移転する。</li>
+</ul>
+</li>
+<li>文の最初の接続言葉の後ろ
+<ul>
+<li>例：ついては，確認後ご返答いたします。</li>
+</ul>
+</li>
+<li>条件や仮定などを表す語の後ろ
+<ul>
+<li>例：台風のため，電車が運休している。</li>
+</ul>
+</li>
+<li>時や場所などの後ろ
+<ul>
+<li>例：本日，本社でお待ちしています。</li>
+</ul>
+</li>
+<li>対等に並んだ語句が長い場合
+<ul>
+<li>例：製造所を担当する製造部と，販売を担当する営業部がある。</li>
+</ul>
+</li>
+<li>語句を並べる場合
+<ul>
+<li>例：総務部，人事部，営業部がある。</li>
+</ul>
+</li>
+<li>意味を正しく伝えるために
+<ul>
+<li>例：部長は，課長の報告を待っていた</li>
+</ul>
+</li>
+<li>その他
+<ul>
+<li>「もちろん」「もしも」「なぜ」などの語の後ろに打つ。</li>
+</ul>
+</li>
+</ol>
+<h3 id="一問一答-17">一問一答</h3>
+<ul>
+<li>読点の付け方が適切なもの</li>
+</ul>
+
+            
+            <script src="kentei.js"></script>
+        </body>
+        </html>
